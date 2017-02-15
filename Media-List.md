@@ -1,6 +1,5 @@
 # Media List
 
 ## Future Assets
-* Spikes
-* Icons for resources: food, water, and medicine
-* Original character sprite
+* Obstacles_Spikes
+* Icons for resources: Res_Food, Res_Water, Res_Medicine
